@@ -1,0 +1,29 @@
+.main {
+  padding: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.analyticsWrapper {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.btn {
+  padding-inline: 0;
+  width: fit-content;
+  align-self: center;
+}
+
+.link {
+  height: 100%;
+  padding-inline: 20px;
+}

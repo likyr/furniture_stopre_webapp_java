@@ -1,0 +1,255 @@
+/* styles.css */
+
+/* Общие стили для всего документа */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f5; /* Светло-серый фон */
+    margin: 0;
+    padding: 20px;
+}
+
+/* Заголовок главной страницы */
+h1 {
+    color: #333; /* Темно-серый цвет */
+    text-align: center;
+}
+
+/* Стили для подзаголовков */
+h2, h3, h4 {
+    color: #0066cc; /* Яркий синий цвет */
+}
+
+/* Стили для ссылок */
+a {
+    color: #00509e; /* Темно-синий цвет */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Стили для форм */
+form {
+    margin: 30px 0;
+    padding: 25px;
+    background-color: #fff; /* Белый фон для форм */
+    border: 2px solid #ccc; /* Серебристая рамка */
+    border-radius: 8px; /* Закругленные углы */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Более выраженная тень */
+}
+
+/* Стили для полей ввода */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="file"] {
+    width: calc(100% - 20px);
+    padding: 12px; /* Увеличенные внутренние отступы */
+    margin: 8px 0; /* Увеличенные отступы сверху и снизу */
+    border: 1px solid #bbb; /* Чуть более темная рамка */
+    border-radius: 6px; /* Закругленные углы */
+    transition: border-color 0.3s; /* Плавный переход для рамки */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="file"]:focus {
+    border-color: #0066cc; /* Синяя рамка при фокусе */
+}
+
+/* Стили для кнопок */
+input[type="submit"],
+button {
+    background-color: #0066cc; /* Яркий синий цвет кнопки */
+    color: white;
+    padding: 12px 18px; /* Увеличенные внутренние отступы */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s; /* Плавный переход для фона */
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #004a99; /* Темнее при наведении */
+}
+
+/* Стили для списка товаров */
+div {
+    margin: 10px 0;
+    padding: 15px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Дополнительные стили для страницы авторизации */
+h4 {
+    margin-bottom: 20px;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: calc(100% - 20px);
+}
+
+input[type="submit"] {
+    margin-top: 12px;
+}
+
+/* Стили для страницы профиля */
+.profile-container {
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-name {
+    font-size: 26px;
+    color: #0066cc;
+    text-align: center;
+}
+
+/* Стили для страницы просмотра товара */
+.product-container {
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 10px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-details {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin: 12px 0 6px;
+}
+
+.user-info {
+    margin: 20px 0;
+    padding: 12px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-list {
+    margin-top: 20px;
+}
+
+.product-item {
+    margin: 12px 0;
+    padding: 12px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.edit-user-form {
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 420px;
+}
+
+.role-item {
+    margin: 12px 0;
+}
+
+button {
+    background-color: #0066cc;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #004a99;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.admin-table th, .admin-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ccc;
+}
+
+.admin-table th {
+    background-color: #0066cc;
+    color: white;
+}
+
+.ban-form {
+    display: inline;
+}
+
+.ban-button {
+    background-color: #e63946;
+    color: white;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.ban-button:hover {
+    background-color: #c53030;
+}
+
+.edit-link, .info-link {
+    color: #00509e;
+    text-decoration: none;
+}
+
+.edit-link:hover, .info-link:hover {
+    text-decoration: underline;
+}
+
+.home-icon {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 26px;
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.home-icon:hover {
+    color: #004a99;
+}

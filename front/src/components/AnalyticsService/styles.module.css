@@ -1,0 +1,21 @@
+.wrapper {
+  width: max-content;
+  border-radius: 11px;
+  padding: 10px;
+  background-color: rgb(210, 210, 210);
+}
+
+.pickYearAndMonth {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.content {
+  margin-block: 30px;
+  text-align: center;
+}
+
+.error {
+  color: red;
+}

@@ -1,0 +1,34 @@
+.form {
+  margin-top: 20px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.selectWrapper {
+  position: relative;
+  width: 100%;
+}
+
+p.select {
+  width: 100%;
+  border-radius: 14px;
+  border-color: rgb(221, 221, 221);
+  height: 40px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+}
+
+p.selectError {
+  border-color: red;
+}
+
+.error {
+  color: red;
+  position: absolute;
+  left: 10px;
+  top: calc(100% + 1px);
+}

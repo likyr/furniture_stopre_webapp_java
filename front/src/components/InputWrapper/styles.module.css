@@ -1,0 +1,11 @@
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.error {
+  color: red;
+  position: absolute;
+  left: 10px;
+  top: calc(100% + 1px);
+}

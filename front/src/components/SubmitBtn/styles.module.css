@@ -1,0 +1,8 @@
+.btn {
+  background-color: #8daed3;
+  font-weight: 700;
+}
+
+.btn:disabled {
+  cursor: default;
+}

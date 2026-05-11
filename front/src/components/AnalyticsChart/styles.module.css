@@ -1,0 +1,14 @@
+.wrapper {
+  width: 100%;
+}
+
+.pickYearAndMonth {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.error {
+  color: red;
+}

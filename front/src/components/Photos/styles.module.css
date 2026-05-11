@@ -1,0 +1,31 @@
+.photosWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.photoGrid {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.photoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.image {
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.btnWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

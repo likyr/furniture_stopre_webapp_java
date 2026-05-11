@@ -1,0 +1,20 @@
+.submitWrapper {
+  position: relative;
+  height: 40px;
+  display: grid;
+  place-items: center;
+}
+
+.msg {
+  position: absolute;
+  top: calc(100% + 5px);
+  width: max-content;
+}
+
+.success {
+  color: green;
+}
+
+.error {
+  color: red;
+}

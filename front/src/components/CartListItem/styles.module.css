@@ -1,0 +1,19 @@
+.gridItem {
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  margin-inline: 40px;
+}
+
+.amount {
+  margin-inline: 5px;
+  background-color: lavender;
+  padding: 2px;
+  border-radius: 8px;
+}
+
+.btn {
+  margin-left: 20px;
+}

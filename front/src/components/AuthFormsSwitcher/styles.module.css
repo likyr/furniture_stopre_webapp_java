@@ -1,0 +1,22 @@
+.wrapper {
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  background-color:lavender;
+}
+
+.btnWrapper {
+  width: 100%;
+  display: flex;
+  gap: 30px;
+}
+
+.btn {
+  width: 100%;
+  border: 1px solid rgb(51, 51, 51);
+  background-color: #fff;
+}

@@ -1,0 +1,16 @@
+.passwordWrapper {
+  position: relative;
+}
+
+.passwordControl {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 20px;
+  cursor: pointer;
+  display: flex;
+}
+
+.eye {
+  color: rgb(221, 221, 221);
+}

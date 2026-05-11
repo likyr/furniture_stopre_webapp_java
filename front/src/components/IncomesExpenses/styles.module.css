@@ -1,0 +1,10 @@
+.wrapper {
+  display: flex;
+  gap: 30px;
+}
+
+.table {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr 1fr 2fr;
+  gap: 20px;
+}
